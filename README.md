@@ -10,7 +10,7 @@ An autonomous AI agent built with **LangChain + LangGraph** that collects, valid
 |--------|-------|-------|
 | **Agent & Workflow** | @Aman Emøni | `app/agent/`, `app/graph/`, `main.py` |
 | **Data Collection** | @~Saddia | `app/tools/google_maps.py`, `app/tools/web_search.py`, `app/tools/scraper.py` |
-| **Data Processing** | @~Print On Demand | `app/tools/validator.py`, `app/services/extraction_service.py` |
+| **Data Processing** | @~Kamran Ahmed | `app/tools/validator.py`, `app/services/extraction_service.py` |
 | **Database & Output** | @~Abdullah Suleman | MongoDB integration, CSV/Excel/JSON export |
 
 ---
